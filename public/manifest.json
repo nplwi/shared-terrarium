@@ -1,0 +1,17 @@
+{
+  "name": "Shared Terrarium",
+  "short_name": "Terrarium",
+  "description": "Ruang akuarium dan terarium bonsai digital santai untuk dua orang.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4EFE6",
+  "theme_color": "#587260",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
